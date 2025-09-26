@@ -5,7 +5,7 @@ export default function App() {
 
   const handleContinue = () => {
     if (agreed) {
-      window.location.href = "https://mozukhealthgroup.org/";
+      window.location.href = "https://mozuk-h6um.vercel.app/";
     }
   };
 
@@ -131,8 +131,8 @@ export default function App() {
           onClick={handleContinue}
           disabled={!agreed}
           className={`w-full py-3 rounded-xl font-semibold transition-colors ${agreed
-              ? "bg-blue-600 text-white hover:bg-blue-700"
-              : "bg-gray-300 text-gray-500 cursor-not-allowed"
+            ? "bg-blue-600 text-white hover:bg-blue-700"
+            : "bg-gray-300 text-gray-500 cursor-not-allowed"
             }`}
         >
           Continue
